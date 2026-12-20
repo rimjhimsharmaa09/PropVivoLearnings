@@ -1,0 +1,16 @@
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\DotnetLearning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\DotnetLearning.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\DotnetLearning.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\DotnetLearning.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\bin\Debug\net11.0\DotnetLearning.exe
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\bin\Debug\net11.0\DotnetLearning.deps.json
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\bin\Debug\net11.0\DotnetLearning.runtimeconfig.json
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\bin\Debug\net11.0\DotnetLearning.runtimeconfig.dev.json
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\bin\Debug\net11.0\DotnetLearning.dll
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\bin\Debug\net11.0\DotnetLearning.pdb
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\DotnetLearning.dll
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\refint\DotnetLearning.dll
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\DotnetLearning.pdb
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\DotnetLearning.genruntimeconfig.cache
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\ref\DotnetLearning.dll
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\obj\Debug\net11.0\DotnetLe.718652C5.Up2Date
