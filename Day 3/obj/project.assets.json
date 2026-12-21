@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\admin\\OneDrive\\Desktop\\c#\\DotnetLearning\\DotnetLearning.csproj",
+      "projectUniqueName": "C:\\Users\\admin\\OneDrive\\Desktop\\c#\\DotnetLearning\\Day 3\\DotnetLearning.csproj",
       "projectName": "DotnetLearning",
-      "projectPath": "C:\\Users\\admin\\OneDrive\\Desktop\\c#\\DotnetLearning\\DotnetLearning.csproj",
+      "projectPath": "C:\\Users\\admin\\OneDrive\\Desktop\\c#\\DotnetLearning\\Day 3\\DotnetLearning.csproj",
       "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\admin\\OneDrive\\Desktop\\c#\\DotnetLearning\\obj\\",
+      "outputPath": "C:\\Users\\admin\\OneDrive\\Desktop\\c#\\DotnetLearning\\Day 3\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config"

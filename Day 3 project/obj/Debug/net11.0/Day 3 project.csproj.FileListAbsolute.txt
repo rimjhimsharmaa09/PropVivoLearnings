@@ -1,0 +1,17 @@
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\bin\Debug\net11.0\Day 3 project.exe
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\bin\Debug\net11.0\Day 3 project.deps.json
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\bin\Debug\net11.0\Day 3 project.runtimeconfig.json
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\bin\Debug\net11.0\Day 3 project.runtimeconfig.dev.json
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\bin\Debug\net11.0\Day 3 project.dll
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\bin\Debug\net11.0\Day 3 project.pdb
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 project.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 project.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 project.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 project.sourcelink.json
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 project.dll
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\refint\Day 3 project.dll
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 project.pdb
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 project.genruntimeconfig.cache
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\ref\Day 3 project.dll
+C:\Users\admin\OneDrive\Desktop\c#\DotnetLearning\Day 3 project\obj\Debug\net11.0\Day 3 pr.357C2459.Up2Date
